@@ -1,17 +1,20 @@
 # 🥂 CAC40° — Le Marché de la Soif
 
-CAC40° est un jeu de soirée d’équipe qui mélange la gestion de stock d’alcools, la spéculation… et la fête !  
-Affrontez-vous par équipes, choisissez vos alcools, surveillez le marché en temps réel, et surtout… buvez avec stratégie pour marquer un max de points !
+CAC40° est un jeu de soirée d’équipe où la fête rencontre la stratégie boursière !  
+Gérez vos alcools, **spéculez**, buvez avec intelligence, et misez sur l’évolution du marché pour devenir l’as de la soirée.
 
-Le lien du site : https://marche-financier.onrender.com
+[➡️ Lien du site](https://marche-financier.onrender.com)
 
 ---
 
 ## 🚀 **But du jeu**
 
-- Gagner le plus de points en équipe (et individuellement) en **consommant** stratégiquement les alcools du marché.
-- Utiliser les opportunités du marché (variation des cotes, événements bull, gestion des stocks) pour maximiser ses scores.
-- Attention : Les “vomi” font perdre des points, surtout s’ils ne sont pas “contrôlés”.
+- **Boire** rapporte des doses bar et alimente le marché, mais ce sont **les paris** qui permettent de gagner le plus de points !
+- Maximisez le score de votre **équipe** (et le vôtre) en jouant sur :
+  - Les consommations (doses bar)
+  - Les paris boursiers (score marché)
+  - Les opportunités du marché (bull, volatilité, etc.)
+- Attention aux “vomi” : ils font perdre des points, surtout s’ils sont non contrôlés !
 
 ---
 
@@ -19,93 +22,100 @@ Le lien du site : https://marche-financier.onrender.com
 
 ### 1. **Créer une partie**
 
-- Un joueur crée une partie avec :
-  - **Heure de début et de fin de marché**
-  - **Liste des joueurs**
-  - **Répartition des équipes** (aléatoires ou personnalisées)
-  - **Sélection des alcools** disponibles (avec quantités/stock initial)
+- Choisissez :
+  - Horaire de début et de fin
+  - Liste des joueurs
+  - Répartition des équipes (auto ou manuelle)
+  - Sélection des alcools (stock initial pour chaque)
 
 > **Exemple :**
-> - Début du marché : 20h30
-> - Fin du marché : 03h00
-> - 8 joueurs en 2 équipes de 4
-> - 5 types d’alcools (Bière, Ricard, Vin blanc, etc.)
-
----
+> - Début : 20h30 — Fin : 03h00
+> - 2 équipes de 4
+> - 4 ou 6 types d’alcools
 
 ### 2. **Rejoindre une partie**
 
-- Chaque partie a un **code** unique.
-- Les joueurs rejoignent la partie avec ce code.
+- Entrez le **code de partie** pour rejoindre l’aventure en équipe.
 
 ---
 
-### 3. **Déroulement de la partie**
+## 🥃 **Boire et parier pour scorer**
 
-- Suivez la partie en direct :
-  - **Scores** des équipes et joueurs mis à jour en temps réel
-  - **Liste des consommations** (qui boit quoi, combien, à quel degré…)
-  - **Photos** des consommations pour valider les points
-  - **Ajout d’un vomi** : 
-    - **-2 pts** si contrôlé (toilettes/haie)
-    - **-10 pts** si non contrôlé (par terre)
-    - Photo obligatoire pour preuve
+### 🥈 **Consommation**
 
-#### 👉 **Ajouter une consommation**
+- Chaque verre bu :
+  - Augmente votre **dose bar** (total de cl bus)
+  - Impacte la **cote** de l’alcool sur le marché (plus il est bu, plus ça monte)
+  - **Remplit votre porte-monnaie** (solde pour miser ensuite)
 
-- Sélectionner le joueur, la boisson, quantité (cl), degré, et ajouter une photo
-- Les points sont automatiquement calculés en fonction de la quantité, du degré, et de la cote de la boisson au moment de la conso
+### 💸 **Parier sur le marché**
 
-#### 👉 **Ajouter un vomi**
+- **2 types de paris** :
+  - **Long (⬆️)** : vous pariez sur la hausse d’une cote
+  - **Short (⬇️)** : vous pariez sur la baisse d’une cote
+- **Seuil automatique** :  
+  Vous pouvez choisir un “seuil de revente auto” (ex : si la cote atteint 1.8, le pari se ferme tout seul !)
+- **Pari manuel** :  
+  Fermez à tout moment pour prendre vos gains/pertes
 
-- Indiquer le joueur, type de vomi (contrôlé/non contrôlé), heure, et photo à l’appui
-- Les points sont automatiquement retirés
+#### **Principe des paris**
+- Vous misez une partie de votre solde (“porte-monnaie”) pour acheter des parts à la cote actuelle.
+- Si la cote va dans le sens de votre pari, vous gagnez !
+- Sinon, vous perdez une partie du montant investi.
+- **Seuls les points des paris (score marché) sont pris en compte pour la victoire “financière”**
 
----
+### ⚖️ **Scores et stratégie**
 
-### 4. **Voir les historiques**
-
-- En cliquant sur le **nom d’un joueur** :
-  - Accédez à l’historique de toutes ses consommations et vomis
-  - Visualisez les **photos** prises pour chaque événement
-
----
-
-## 📈 **Marché et cotes des alcools**
-
-- Les **cotes** des alcools évoluent toutes les **2 minutes** selon :
-  - La demande (combien ont été consommés)
-  - Les stocks restants
-- Un **événement "Bull"** peut arriver pendant la soirée :
-  - Les cotes de certains alcools explosent temporairement
-  - Soyez attentif pour maximiser vos points pendant ce moment !
+- À tout moment, chaque joueur peut choisir :
+  - **Se concentrer sur la boisson (doses bar)** : qui a le plus “bu” ?
+  - **Tenter le gros score boursier (score marché)** : qui a le mieux parié ?
+- L’équipe gagnante sera celle qui optimise les deux !
 
 ---
 
-## 🏆 **Fin de partie**
+## 📈 **Marché et volatilité**
 
-- À la fin, l’équipe et le joueur avec le plus de points remportent la soirée
-- Un **album photo** de la soirée peut être généré (toutes les photos prises pendant la partie)
-
----
-
-## 📝 **Résumé des règles**
-
-- Boire rapporte des points selon l’alcool, la quantité, le degré et la cote
-- Vomi fait perdre des points (plus si non contrôlé)
-- Suivez vos stats et celles de vos potes
-- Profitez du marché et de ses opportunités
+- Les cotes bougent **en temps réel** (toutes les 2 min) :
+  - Selon la demande (qui boit quoi)
+  - Selon le stock restant
+  - Avec inertie et un gros effet “bull” ponctuel pour animer la partie
 
 ---
 
-## ℹ️ Hébergement et mise en veille
+## 🤢 **Vomi et malus**
 
-Ce site est hébergé sur une plateforme gratuite qui met automatiquement le serveur en veille lorsqu’il n’est pas utilisé pendant un certain temps.
+- Un “vomi” retire :
+  - **-2 pts** s’il est contrôlé (toilettes, haie)
+  - **-10 pts** si non contrôlé (par terre)
+- Ajoutez une photo pour valider !
 
-**👉 Si une page noire s’affiche ou si le chargement semble long, c’est normal : le site est simplement en train de se réveiller !**  
-Patiente quelques secondes et tout devrait fonctionner normalement.
+---
 
-Merci de ta compréhension 🍻
+## 🏁 **Fin de partie et résultats**
+
+- Scores **en temps réel** tout au long de la soirée
+- À la fin :
+  - Classement par équipes ET par joueur (score marché + doses bar)
+  - Génération d’un **album photo** récapitulatif (optionnel)
+
+---
+
+## 📝 **Résumé rapide des règles**
+
+- **Bois, marque des doses bar, et fais grimper la cote**
+- **Parie sur la hausse/baisse avec long ou short**
+- **Fixe un seuil pour revendre automatiquement, ou fais-le à la main**
+- **Accumule du score “marché” grâce à tes bons paris**
+- **Gère ton porte-monnaie pour maximiser tes prises**
+- **Vomi = malus !**
+- **Optimise ta stratégie solo ou d’équipe, et amuse-toi 🍻**
+
+---
+
+## ℹ️ **Infos techniques**
+
+- **Site hébergé gratuitement** : il peut mettre quelques secondes à “se réveiller” si personne n’a joué récemment (écran noir ou attente, c’est normal).
+- Toutes les données sont temporaires, jeu éphémère le temps d’une soirée.
 
 ---
 
